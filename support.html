@@ -6,12 +6,12 @@
 <meta name="theme-color" content="#f5fbfb">
 <meta name="robots" content="noindex">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://api.github.com; script-src 'self'; object-src 'none'; base-uri 'none'; form-action https://yoomoney.ru; frame-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src https://api.github.com; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; upgrade-insecure-requests">
 <title>HolyPad — скачать и поддержать</title>
 <link rel="icon" href="assets/logo.png">
 <link rel="stylesheet" href="download.css?v=1">
-<link rel="stylesheet" href="support.css?v=1">
-<script defer src="support.js?v=1"></script>
+<link rel="stylesheet" href="support.css?v=110">
+<script defer src="support.js?v=110"></script>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" class="icons">
@@ -37,23 +37,14 @@
 <p id="intro"></p>
 <div id="devices"></div>
 <div id="options" hidden>
-<form id="support-form" method="post" target="_self" accept-charset="UTF-8">
-<input type="hidden" name="receiver"><input type="hidden" name="quickpay-form" value="button">
-<input type="hidden" name="label"><input type="hidden" name="successURL">
-<div id="methods" role="group">
-<label><input type="radio" name="paymentType" value="AC" checked><span id="cardLabel"></span></label>
-<label><input type="radio" name="paymentType" value="PC"><span id="walletLabel"></span></label>
-</div>
 <div class="offers">
-<button class="offer" type="submit" name="sum" value="100" data-amount="100"><svg aria-hidden="true"><use href="#heart"></use></svg><span></span><strong>100 ₽</strong></button>
-<button class="offer" type="submit" name="sum" value="500" data-amount="500"><svg aria-hidden="true"><use href="#heart"></use></svg><span></span><strong>500 ₽</strong></button>
-<button class="offer" type="submit" name="sum" value="800" data-amount="800"><svg aria-hidden="true"><use href="#heart"></use></svg><span></span><strong>800 ₽</strong></button>
-<a class="offer" id="free" data-amount="0"><svg aria-hidden="true"><use href="#down"></use></svg><span><span id="later"></span> <b id="now"></b></span></a>
+<a class="offer" id="fixed" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#heart"></use></svg><span></span><strong>100 ₽</strong></a>
+<a class="offer" id="custom" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#heart"></use></svg><span></span><strong></strong></a>
+<a class="offer" id="free"><svg aria-hidden="true"><use href="#down"></use></svg><span><span id="later"></span> <b id="now"></b></span></a>
 </div>
-</form>
 <div class="safety"><svg aria-hidden="true"><use href="#lock"></use></svg><span id="safety"></span></div>
 </div>
-<div id="resume" hidden><a id="take-file"></a>
+<div id="resume" hidden aria-live="polite"><a id="take-file"></a>
 <button id="choice" type="button" class="under"></button></div>
 </template>
 </section>
